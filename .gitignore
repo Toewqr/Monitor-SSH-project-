@@ -1,0 +1,70 @@
+# ── Dependencias ──
+node_modules/
+jspm_packages/
+bower_components/
+
+# ── Secretos y configuración local ──
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ── Logs ──
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Base de datos local (si mongoDB/ tiene archivos de mongod) ── 
+
+mongoDB/data/
+mongoDB/db/
+mongoDB/*.wt
+mongoDB/mongod.lock
+mongoDB/journal/
+mongoDB/diagnostic.data/
+mongoDB/WiredTiger* 
+
+# ── SSH / controlador_ssh (claves, known_hosts, logs) ──
+controlador_ssh/keys/
+controlador_ssh/*.pem
+controlador_ssh/*.key
+controlador_ssh/known_hosts
+controlador_ssh/*.log
+
+# ── Build / cache ──
+dist/
+build/
+.cache/
+coverage/
+.nyc_output/
+
+# ── Archivos temporales / basura ──
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*~
+3000;
+
+# ── Sistema operativo ──
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── Editores / IDE ──
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ── Otros ──
+uploads/
+*.sqlite
+*.sqlite3

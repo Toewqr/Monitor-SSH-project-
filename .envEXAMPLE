@@ -1,0 +1,5 @@
+PORT=3000
+MONGO_URI=mongodb://localhost:27017/tu_db
+SECRET_JWT_KEY=cambia_esto_por_un_secret_largo
+NODE_ENV=development
+COOKIE_NAME=sesion
