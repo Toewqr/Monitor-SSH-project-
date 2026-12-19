@@ -46,15 +46,15 @@ entrada, manejo de sesiones, diseño de APIs y seguridad web.
 - [x] Gestión de conexiones SSH (crear, editar, eliminar).
 - [x] Monitoreo en tiempo real vía **WebSockets**.
 - [x] Visualización de métricas de hardware (CPU, RAM, disco).
-- [x] Visualización de parámetros de red (interfaces, conexiones, puertos).
-- [x] Registro de accesos y actividad de usuarios.
-- [x] Roles de usuario (admin / usuario común).
-- [x] Validación de entrada con `express-validator`.
+- [ ] Visualización de parámetros de red (interfaces, conexiones, puertos).
+- [ ] Registro de accesos y actividad de usuarios.
+- [ ] Roles de usuario (admin / usuario común).
+- [ ] Validación de entrada con `express-validator`.
 - [x] Protección de rutas con middleware de autenticación y rol.
-- [x] Cabeceras de seguridad con `helmet` (CSP incluida).
+- [ ] Cabeceras de seguridad con `helmet` (CSP incluida).
 - [x] Rate limiting en endpoints sensibles (`/login`, `/registro`).
-- [ ] *(pendiente / opcional)* Gráficos históricos con almacenamiento de métricas.
-- [ ] *(pendiente / opcional)* Alertas por umbral (CPU > 90%, etc.).
+- [ ] *(pendiente )* Gráficos históricos con almacenamiento de métricas.
+- [ ] *(pendiente )* Alertas por umbral (CPU > 90%, etc.).
 
 ---
 
