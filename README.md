@@ -35,7 +35,7 @@ concurrente y el monitoreo de servidores.
 Nuestro objetivo principal fue aplicar los conocimientos adquiridos durante
 la carrera en un contexto práctico: integración de protocolos de red (SSH,
 WebSockets), autenticación y autorización (JWT, roles), validación de
-entrada, manejo de sesiones, diseño de APIs y seguridad web.
+entrada, manejo de sesiones, y seguridad web.
 
 ---
 
